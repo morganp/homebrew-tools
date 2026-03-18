@@ -13,6 +13,6 @@ class Ncdiff < Formula
   end
 
   test do
-    assert_predicate bin/"ncdiff", :exist?
+    assert_path_exists bin/"ncdiff"
   end
 end
