@@ -1,8 +1,8 @@
 class Ncdiff < Formula
   desc "Metadata-first terminal diff explorer for two directory trees"
   homepage "https://github.com/morganp/ncdiff"
-  url "https://github.com/morganp/ncdiff/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "589cac85c07cc953f27603cda78b532077356fcb886db7defddaba8f07876c62"
+  url "https://github.com/morganp/ncdiff/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "f4a3d95ff763cfa786bc2a286f8bc01d2a1ea8f79e09c488ff029d85783c6f13"
   license "MIT"
 
   uses_from_macos "ncurses"
