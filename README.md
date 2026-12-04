@@ -27,4 +27,4 @@ cask "<cask>"
 
 ## Casks
 
-- `herdr-app-browser`: the [Herdr desktop app fork with browser panes](https://github.com/morganp/herdr-app/tree/feature/webkit-pane) (Apple silicon). Conflicts with the official `herdr-app` cask; uninstall that first. Not notarized; the cask clears the quarantine flag on install.
+- `herdr-app-browser`: the [Herdr desktop app fork with browser panes](https://github.com/morganp/herdr-app/tree/main) (Apple silicon). Conflicts with the official `herdr-app` cask; uninstall that first. Not notarized; the cask clears the quarantine flag on install.
