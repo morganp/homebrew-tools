@@ -1,10 +1,10 @@
 cask "herdr-app-browser" do
-  version "0.1.20-browser.1"
-  sha256 "9c48d3324bf7fae2ce8ed786ba82b4c618512bf3d26d119999f0b7d984c21e4d"
+  version "0.1.20-browser.2"
+  sha256 "703342a0d7c957828fb9b0bfb58431ccc0fe010be09226f04d5b136bdb13631a"
 
   url "https://github.com/morganp/herdr-app/releases/download/v#{version}/Herdr-browser-#{version}-arm64.zip"
   name "Herdr (browser panes)"
-  desc "Herdr desktop app fork with web page panes beside terminals"
+  desc "Herdr desktop app fork with web page panes and remote files"
   homepage "https://github.com/morganp/herdr-app/tree/feature/webkit-pane"
 
   livecheck do
@@ -31,7 +31,7 @@ cask "herdr-app-browser" do
   ]
 
   caveats <<~EOS
-    This is a personal fork of Herdr built with browser panes (macOS WebKit).
+    This is a personal fork of Herdr built with browser panes (macOS WebKit) and remote files.
     It does not update itself; use `brew upgrade --cask herdr-app-browser`.
     It is signed ad hoc, not notarized.
   EOS
