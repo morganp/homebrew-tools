@@ -2,6 +2,8 @@
 
 ## How do I install these formulae and casks?
 
+Trust the tap once (Homebrew refuses casks from untrusted taps): `brew tap morganp/tools && brew trust morganp/tools`.
+
 `brew install morganp/tools/<formula>` or `brew install --cask morganp/tools/<cask>`
 
 Or `brew tap morganp/tools` and then `brew install <formula>`.
