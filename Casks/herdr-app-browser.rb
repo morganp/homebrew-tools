@@ -5,7 +5,7 @@ cask "herdr-app-browser" do
   url "https://github.com/morganp/herdr-app/releases/download/v#{version}/Herdr-browser-#{version}-arm64.zip"
   name "Herdr (browser panes)"
   desc "Herdr desktop app fork with web page panes and remote files"
-  homepage "https://github.com/morganp/herdr-app/tree/feature/webkit-pane"
+  homepage "https://github.com/morganp/herdr-app/tree/main"
 
   livecheck do
     url :url
