@@ -1,6 +1,6 @@
 cask "herdr-app-browser" do
-  version "0.1.20-browser.9"
-  sha256 "355efa07c90baf66a4136b963364ad148e0e34fed5bb4969a31c2f811dc48fff"
+  version "0.1.20-browser.10"
+  sha256 "e52542ef460e79142d02e0ca1aaf21fa54182af806ff3fde25d0d99d56f3a279"
 
   url "https://github.com/morganp/herdr-app/releases/download/v#{version}/Herdr-browser-#{version}-arm64.zip"
   name "Herdr (browser panes)"
